@@ -1,0 +1,32 @@
+:root {
+  --light-yellow: 39, 100%, 97%;      /* #FFF9EE */
+  --dark-grey: 60, 4%, 11%;           /* #1D1D1B */
+  --primary: 140, 13%, 45%;           /* #64826E */
+  --secondary: 113, 13%, 76%;         /* #BACAB7 */
+  --tertiary: 217, 31%, 58%;          /* #728BB4 */
+  --apartment-bg: #877e98;
+}
+
+.light-yellow-bg {
+  background-color: hsl(var(--light-yellow));
+}
+
+.dark-grey-bg {
+  background-color: hsl(var(--dark-grey));
+}
+
+.primary-bg {
+  background-color: hsl(var(--primary));
+}
+
+.tertiary-bg {
+  background-color: hsl(var(--tertiary));
+}
+
+.white-text {
+  color: #ffffff;
+}
+
+.dark-grey-text {
+  color: hsl(var(--dark-grey));
+}

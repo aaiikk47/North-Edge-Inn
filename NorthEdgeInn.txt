@@ -1,0 +1,545 @@
+================================================================================
+BUSINESS RESEARCH REPORT: NORTH EDGE INN (KANDITHEEMU, MALDIVES)
+================================================================================
+Research Date: November 28, 2026
+Prepared According To: research-playbook.md (Phases 1-13)
+Output Scope: Research only (no PRD, website prompt, implementation plan, or code)
+
+--------------------------------------------------------------------------------
+1. EXECUTIVE SUMMARY
+--------------------------------------------------------------------------------
+North Edge Inn is a small, budget-friendly local-island guesthouse located on
+Falaky Hingun (Amaaz, Falaky Hingun), Kanditheemu, Shaviyani Atoll (Upper North
+Province, postal code 03010), Maldives. Operating on an inhabited local island
+roughly 259 km north of Malé (or ~195 km in general regional estimates), the
+property serves travelers seeking an affordable, quiet, and authentic Maldivian
+village stay with access to local beaches, surfing, and island excursions.
+
+Across public platforms, North Edge Inn holds a 4.5 / 5 rating on Google Maps
+(10 reviews: eight 5-star, one 3-star, one 2-star) and is classified as a 3-star
+guesthouse on Hotels.com/Expedia and Resort Life Travel (though Agoda's primary
+listing classifies it as a 4-star Private Villa). Verified nightly rates on
+Hotels.com (checked for Nov 29-30 and Dec 10-11, 2026, 2 adults) start at
+USD 45/night base rate (USD 70 total with taxes and fees, non-refundable;
+USD 59/night or USD 84 total refundable; EUR 64 total on the EU storefront),
+with Google Hotels metasearch showing MVR 1,075-1,077 across Traveloka, Expedia,
+Hotels.com, Bluepillow, Kiwi.com, Vio.com, goseek.com, Etrip.net, and
+dealbase.com. Continental breakfast (6:30 AM - 7:30 AM) and Wi-Fi are included.
+
+The business currently has no verified live official website: Google Maps has
+no website link ("Add website" prompt shown), and `https://northedgeinn.com/`
+failed DNS resolution (`ERR_NAME_NOT_RESOLVED`) on November 28, 2026. No
+verified standalone Instagram, Facebook, TikTok, or YouTube accounts were
+found; instead, the property relies on third-party OTAs (Expedia/Hotels.com,
+Agoda, Traveloka, metasearch engines) and the local destination portal
+Visit Kanditheemu (`visitkanditheemu.com`). Significant cross-platform
+inconsistencies exist—including room count (5 vs. 8 vs. 9 rooms), phone
+numbers (`+960 913-3968`, `9568855`, `+960 966-2661`), email addresses
+(`northedgeinn@gmail.com` vs. `sales@northedgeinn.com`), check-in/out times,
+and conflicting OTA claims about pets, parking, a pool, and a fitness center.
+
+--------------------------------------------------------------------------------
+2. BUSINESS IDENTITY AND BACKGROUND
+--------------------------------------------------------------------------------
+- Official / Listing Name: North Edge Inn
+  (Note: One photo alt-text on Hotels.com reads "Northside Edge Inn", while the
+  carved wooden exterior sign visible in Google Maps visitor photography reads
+  "North Edge Inn".)
+- Business Category: Local island guesthouse / 3-star hotel (Google Maps:
+  "3-star hotel"; Hotels.com & Resort Life Travel: "3-star guesthouse"; Agoda
+  primary listing ID 9060546: "4-star Villa"; Agoda secondary stub ID
+  h73440617: "3.0-star" property).
+- Location & Address:
+  - Google Maps: Falaky Hingun, Kanditheemu (Plus Code: CWR8+6J Kanditheemu;
+    Coordinates: 6.4405355, 72.9165261)
+  - Visit Kanditheemu: Amaaz, Falaky Hingun, Kanditheemu, Maldives
+  - Hotels.com: North Edge Inn, Kanditheemu, Upper North Province, 03010, Maldives
+    (Coordinates: 6.440922, 72.917455)
+  - Resort Life Travel: Falaky Hingun, Kanditheemu, Maldives (Note: Resort Life
+    Travel erroneously states "Noonu Atoll" in its body copy/breadcrumbs;
+    Kanditheemu is in Shaviyani Atoll.)
+- Operational History: Publicly verifiable review timestamps on Google Maps
+  date back at least 7 years (e.g., reviews by Mohamed Irusham and Irfan Raja
+  from "7 years ago", and an owner-uploaded bedroom photo dated August 2019).
+  Exact founding date and legal owner/company name were not publicly verified.
+- Current Operational Status: Active and bookable online (live availability
+  confirmed on Hotels.com for November and December 2026; listed on Google
+  Hotels metasearch and Visit Kanditheemu).
+- Contact Details Found Across Sources (contains unresolved discrepancies):
+  - Phone (Google Maps & guide.visitkanditheemu.com): +960 913-3968 / 913 3968
+  - Phone (visitkanditheemu.com/kanditheemu/northedgeinn/): 9568855
+  - Phone (Reddit citation via web search): +960 966-2661
+  - Email (visitkanditheemu.com): northedgeinn@gmail.com
+  - Email (Reddit citation via web search): sales@northedgeinn.com
+
+--------------------------------------------------------------------------------
+3. PRODUCTS AND SERVICES
+--------------------------------------------------------------------------------
+3.1 Room Categories & Configurations
+Verified room information differs significantly by platform:
+- Hotels.com (Property ID 45672875):
+  - Property Size: 5 rooms total.
+  - Listed Room Category: "Comfort Room" (only 1 category listed; "1 bedroom",
+    "Sleeps 2", "1 Double Bed").
+  - Room Size: Not specified on Hotels.com.
+  - Room Amenities: Individually furnished and decorated, climate-controlled
+    air conditioning, free Wi-Fi, private bathroom with hydromassage showerhead,
+    free toiletries, dressing gowns, towels, bed sheets, electric kettle, free
+    bottled water, free tea bags/instant coffee, safe, wardrobe/closet, daily
+    housekeeping. Cots/cribs not available.
+- Google Maps Photos Observation:
+  - Photos show both Double rooms (dark wood headboard, white linens, patterned
+    accent cushions/bed runner) and a Twin room (two single beds with white
+    linens and grey/white patterned pillows), indicating more than just a
+    single double-bed layout exists physically.
+- Agoda Primary Listing (Property ID 9060546):
+  - Lists the entire property as a single "Private Villa" (175 m² / 1,884 ft²,
+    max 12 adults, 5 bedrooms, 5 bathrooms, full kitchen):
+    * Bedroom 1: 1 double bed
+    * Bedroom 2: 2 single beds
+    * Bedroom 3: 1 king bed
+    * Bedroom 4: 1 king bed + 1 single bed
+    * Bedroom 5: 1 king bed + 1 single bed
+  - Note: Agoda's layout appears to package all 5 rooms together as a whole-
+    villa rental, whereas Hotels.com sells individual rooms ("Comfort Room").
+- Visit Kanditheemu:
+  - `/stay/` lists 8 rooms; `guide.visitkanditheemu.com` lists 9 rooms. No room
+    categories or descriptions are published on Visit Kanditheemu.
+
+3.2 Published Pricing & Fees (Observed November 28, 2026)
+- Hotels.com (Nov 29-30, 2026, 2 adults, 1 Comfort Room):
+  - US Storefront (USD):
+    * Non-refundable: $45/night base rate -> $70 total (including taxes & fees).
+    * Fully refundable (until 8:00 AM on check-in day): $59/night base rate ->
+      $84 total (including taxes & fees).
+  - EU Storefront (EUR): EUR 64 total (non-refundable, including taxes & fees).
+- Hotels.com (Dec 10-11, 2026, 2 adults, 1 Comfort Room):
+  - US Storefront (USD): $45/night base rate (non-refundable).
+- Google Hotels Metasearch (Nov 29-30, 2026, 2 adults, displayed in MVR):
+  - Traveloka.com: Rf 1,075
+  - Expedia.com / Hotels.com / Bluepillow.com: Rf 1,076
+  - Kiwi.com / Vio.com / goseek.com / Etrip.net / dealbase.com: Rf 1,077
+    (tagged "Free breakfast")
+- Mandatory Local / City Tax (Hotels.com):
+  - USD 6.00 per person, per night (collected at check-in or checkout; does not
+    apply to children under 2 years old).
+- Extra Bed Fee (Hotels.com):
+  - Rollaway beds available for USD 9.00 per day.
+- Agoda & Visit Kanditheemu & Resort Life Travel:
+  - Agoda showed "Sold out" for Nov 29-30 and Dec 10-11, 2026 with no prices.
+  - Visit Kanditheemu publishes no room rates.
+  - Resort Life Travel requires a quotation request (B2B/agent or WhatsApp).
+
+3.3 Dining & Meal Arrangements
+- Breakfast: Complimentary continental breakfast served daily from 6:30 AM to
+  7:30 AM (Hotels.com, Google Maps snippet). Some aggregators also mention
+  Asian breakfast options.
+- In-Room Refreshments: Electric kettle, free bottled water, free tea bags /
+  instant coffee (Hotels.com); Google Maps photos show a counter area with a
+  red espresso/coffee machine, electric kettle, bottled water, and tea/coffee
+  tins.
+- On-Site Food & Outdoor Dining: Hotels.com lists private picnics, a barbecue
+  grill, a picnic area, a grocery/convenience store on-site, and a free
+  grocery shopping service. Full-board or half-board dinner arrangements are
+  not itemized with published prices on any verified platform; guests on
+  Kanditheemu also have access to local island cafés and homemade food vendors.
+
+3.4 Amenities & Guest Services
+- Verified / Consistent Across Sources:
+  - Air-conditioned rooms (climate-controlled AC)
+  - Free Wi-Fi (rooms and public areas)
+  - 24-hour front desk (Hotels.com) / luggage storage / lockers / front-desk safe
+  - Daily housekeeping & laundry facilities (washer/dryer noted on Agoda)
+  - Tour and ticket assistance (island tours, water activities, local
+    experiences noted in Google Maps review and Hotels.com)
+  - Beach towels, beach loungers, beach umbrellas, garden, picnic/BBQ area
+    (Hotels.com)
+- Conflicting / Unverified OTA Claims (require direct owner confirmation):
+  - Pets: Google Maps "About" tab and Agoda list "Pet-friendly" / "Pets allowed";
+    Hotels.com explicitly states "Pets not allowed".
+  - Parking: Agoda lists "Free on-site parking"; Hotels.com states "No on-site
+    parking available".
+  - Pool & Fitness Center: Resort Life Travel and Agoda's boilerplate FAQ
+    mention a "Pool" and "Fitness center" (plus Agoda's long-form text mentions
+    volleyball/badminton courts and live cultural shows), whereas Hotels.com,
+    Visit Kanditheemu, and all 17 Google Maps photos show no pool or gym.
+
+3.5 Market Positioning
+North Edge Inn is positioned as a budget-friendly, no-frills local island
+guesthouse ($45-$59/night base; ~$70-$84/night with taxes). Compared to
+boutique local alternatives like Gardens Kanditheemu (which offers a pool, spa,
+and open-air restaurant), North Edge Inn competes on affordability, homely
+hospitality, and value as a base for exploring Kanditheemu.
+
+--------------------------------------------------------------------------------
+4. TARGET AUDIENCE AND CUSTOMER NEEDS
+--------------------------------------------------------------------------------
+Based on room configurations, pricing, island context, and review feedback, the
+primary target audiences appear to be:
+1. Budget-conscious international tourists and backpackers seeking an authentic
+   local Maldivian island experience rather than a luxury private resort.
+2. Surfers, snorkelers, and nature/culture travelers drawn to Kanditheemu's
+   uncrowded surf point (Bolikattafulhi), reef/shark-spotting, mangroves, and
+   Thaana heritage.
+3. Small groups or families (supported by twin/multi-bed configurations and
+   Agoda's 5-bedroom whole-villa listing, though Hotels.com only exposes a
+   2-person Comfort Room).
+4. Domestic/Maldivian travelers or regional visitors (suggested by several
+   Maldivian reviewer names on Google Maps).
+
+Key Pre-Booking Information Needs (currently poorly answered online):
+- How to actually get to Kanditheemu from Velana International Airport (MLE) —
+  flight vs. speedboat vs. public ferry options, durations, and costs.
+- Exact room types available (Double vs. Twin vs. Family/whole-house) and real
+  total pricing including Green/City tax.
+- Meal options beyond the 6:30-7:30 AM breakfast (lunch/dinner availability).
+- Excursion offerings and prices (snorkeling, surf guiding, shark point, fishing).
+- Reliable direct contact method (WhatsApp/phone/email) given conflicting numbers.
+
+--------------------------------------------------------------------------------
+5. GOOGLE MAPS AND REVIEW ANALYSIS
+--------------------------------------------------------------------------------
+Checked: November 28, 2026
+Listing URL: https://maps.app.goo.gl/w1X7ernADgf9M1Kd8
+Resolved URL: https://www.google.com/maps/place/North+Edge+Inn/@6.4405355,72.9165261,17z/
+
+5.1 Listing Metrics & Attributes
+- Rating: 4.5 / 5 across 10 reviews
+- Star Distribution: 5★: 8 | 4★: 0 | 3★: 1 | 2★: 1 | 1★: 0
+- Category: 3-star hotel
+- Location Score (Google Maps): 2.6 · "Good for visitors"
+- Attributes Listed: Air-conditioned, Pet-friendly
+- Check-out Time: 12:00 (Check-in not listed)
+- Owner Responses: 0 across all 10 reviews.
+
+5.2 Complete Review Breakdown (All 10 Available Reviews)
+1. md riad (Local Guide, 5/5, "a year ago", Rooms 4, Service 4, Location 4):
+   Praised "comfort, peace, and excellent hospitality", "neat, spacious, and cozy
+   rooms, perfect for both short and long stays", "quiet area", "warm,
+   welcoming" staff ("truly homely"), and help arranging "island tours, water
+   activities, and local experiences". Described it as a "budget-friendly yet
+   memorable choice for travelers seeking authentic island comfort."
+2. UHLHU MOHD (5/5, "11 months ago"): Subratings only (Rooms: 5, Service: 5).
+3. Mohamed Irusham (5/5, "7 years ago"): "Excellent service".
+4. Hathim Ahmed (Local Guide, 2/5, "Edited 4 years ago"): "Good place to stay"
+   (low 2-star rating with positive-sounding text, no explanation given).
+5. SANYH Aboobakuru (3/5, "4 years ago"): Rating only.
+6. Moosa Hassan ("a year ago"), ahmed ahsan ("4 years ago"), SANI RASHID SHAFEER
+   ("5 years ago"), FIRO PHOTOS ("6 years ago"), Irfan Raja ("7 years ago"):
+   All 5/5 ratings with no written text.
+
+5.3 Other Platforms' Reviews
+- Hotels.com: "No reviews yet".
+- Agoda (both listings): No reviews or numerical score.
+- Resort Life Travel: Displays 4.5 / 5 based on 10 reviews (mirroring Google).
+- Booking.com & TripAdvisor: No active dedicated review pages indexed.
+
+5.4 Customer Language & Sentiment Summary
+- Recurring positive themes: Hospitality, "homely" and welcoming staff, neat/
+  spacious/cozy rooms, quiet peaceful location, budget-friendly value, and
+  helpful excursion/activity coordination.
+- Limitations of review data: Only 10 reviews total on Google Maps, and only 3
+  have written comments (two of which are 3-4 words long). No recent negative
+  written complaints exist, though two older/mid ratings (2★ and 3★) lack
+  explanatory text.
+
+--------------------------------------------------------------------------------
+6. SOCIAL MEDIA AUDIT
+--------------------------------------------------------------------------------
+- Instagram: No verified official account found for North Edge Inn Kanditheemu.
+- Facebook: No verified official page found for North Edge Inn Kanditheemu.
+- TikTok / YouTube: No verified official accounts found.
+- Indirect Social/Portal Presence: North Edge Inn is listed on Visit
+  Kanditheemu (`visitkanditheemu.com`), which maintains destination-level social
+  channels for Kanditheemu tourism rather than property-specific accounts.
+- Cross-Platform Consistency Issue: Without owned social channels, prospective
+  guests cannot see recent room updates, seasonal offers, or direct messaging
+  links (e.g., WhatsApp/Instagram DM) from the business itself.
+
+--------------------------------------------------------------------------------
+7. EXISTING WEBSITE AND DIGITAL PRESENCE
+--------------------------------------------------------------------------------
+- Official Website Status: No active official website was found.
+  - Google Maps displays "Add website".
+  - `https://northedgeinn.com/` failed DNS resolution (`net::ERR_NAME_NOT_RESOLVED`)
+    when tested on November 28, 2026. (Note: `sales@northedgeinn.com` appeared
+    in a secondary Reddit-indexed citation, suggesting the domain may have
+    existed previously or been planned, but is currently inactive.)
+- Active Third-Party Digital Channels:
+  1. Hotels.com / Expedia (Property ID `45672875`) — live booking engine,
+     pricing, policies, 10+ photos; Expedia returned HTTP 429 anti-bot check.
+  2. Agoda (Primary ID `9060546` + stub `h73440617`) — listed as a 5-bedroom
+     Private Villa, currently showing "Sold out" for late Nov / mid Dec 2026.
+  3. Visit Kanditheemu (`visitkanditheemu.com/kanditheemu/northedgeinn/` and
+     `guide.visitkanditheemu.com`) — static directory listing, 4 property
+     photos, no online booking or pricing.
+  4. Resort Life Travel (`resortlife.travel/guesthouse/north-edge-inn`) —
+     B2B/agent quotation listing with 14 mirrored photos.
+  5. Metasearch / Aggregators: Google Hotels, Traveloka (blocked by DataDome
+     CAPTCHA HTTP 403 during inspection), Bluepillow, Kiwi.com, Vio.com,
+     goseek.com, Etrip.net, dealbase.com.
+- Digital Customer Journey & Friction:
+  Discovery (Google Maps / OTA / Visit Kanditheemu) -> High friction due to
+  missing official website, no social media, conflicting room counts (5 vs. 8
+  vs. 9), conflicting contact details, and missing transfer/excursion guides.
+
+--------------------------------------------------------------------------------
+8. VISUAL IDENTITY AND ASSET INVENTORY
+--------------------------------------------------------------------------------
+8.1 Observable Brand Identity
+- Logo / Typography: No standalone digital logo file was found. Physical
+  signage visible in Google Maps visitor photos shows a carved wooden sign
+  mounted on the front picket fence reading "North Edge Inn" in dark lettering.
+- Exterior Architecture & Colors: Two-story building with peach/tan painted
+  walls, a curved upper-floor balcony with ceiling fan, a white/light-grey
+  concrete boundary wall topped with a brown wooden picket fence, a light-blue
+  metal gate, and potted yellow/orange flowering plants at the entrance.
+- Interior & Room Styling: Warm dark-wood furniture (headboards, wardrobes,
+  floating bathroom vanities, mirror frames), wood-look tile flooring, white
+  bed linens paired with patterned orange/black or navy/gold accents, striped
+  curtains, modern white rectangular sinks, rolled white towels on wooden trays,
+  and welcoming palm-leaf bed art ("WELCOME TO KANDITHEEM" with a fish motif).
+
+8.2 Publicly Accessible Photo Inventory
+- Google Maps: 17 photos total (8 Rooms, 2 Exterior, 3 From visitors, 3 By owner,
+  plus beach/sunset views).
+- Hotels.com: 10+ photos (twin room, gated entrance, sitting room with patterned
+  armchairs, bathrooms).
+- Visit Kanditheemu: 4 property photos (`/media/properties/northedgeinn/`).
+- Resort Life Travel: 14 property gallery photos (Supabase-hosted mirror).
+
+8.3 Asset Limitations & Licensing
+- No high-resolution brand logo, staff/owner portraits, dining/breakfast food
+  photos, or excursion action photos were found.
+- Publicly visible photos on OTAs and Google Maps (especially visitor-uploaded
+  photos) are subject to platform terms and photographer copyright; commercial
+  reuse on a new website requires obtaining original files or permission from
+  the property owner.
+
+--------------------------------------------------------------------------------
+9. BUSINESS OPERATIONS AND CUSTOMER JOURNEY
+--------------------------------------------------------------------------------
+- Check-in / Check-out:
+  - Hotels.com & Agoda: Check-in 12:00 PM / Check-out 12:00 PM.
+  - Visit Kanditheemu: Check-in from 12:30 / Check-out by 14:00.
+  - Minimum check-in age: 18 (Hotels.com). Front desk greets guests on arrival
+    (24-hour front desk listed on Hotels.com).
+- Payment & Deposits (Hotels.com):
+  - Accepts Visa, Mastercard, American Express. States cash is not accepted for
+    room payment, though cash/card deposit may be required for incidentals at
+    check-in along with government-issued photo ID.
+  - Mandatory City/Green Tax: USD 6.00 per person/night (exempt under age 2).
+- Cancellation Policy (Hotels.com):
+  - Offers both Non-refundable rates and Fully Refundable rates (free
+    cancellation until 8:00 AM local time on check-in day).
+- Child & Extra Bed Policy:
+  - Hotels.com: Rollaway beds USD 9.00/day; cots/cribs unavailable.
+  - Agoda: States children ages 2-12 stay free of charge (existing bedding).
+- Current Booking & Enquiry Channels:
+  - Online via OTAs (Hotels.com, Expedia, Traveloka, etc.) or B2B travel agents
+    (Resort Life Travel).
+  - Direct phone/email enquiries via numbers/emails listed on Google Maps and
+    Visit Kanditheemu.
+
+--------------------------------------------------------------------------------
+10. COMPETITOR ANALYSIS (KANDITHEEMU ISLAND)
+--------------------------------------------------------------------------------
+Kanditheemu has a small, tight-knit local hospitality market consisting of
+registered guesthouses and homestays. Key local competitors verified on
+`visitkanditheemu.com` and `guide.visitkanditheemu.com`:
+
++----------------------+-------+-------------------------+--------------------+
+| Property             | Rooms | Key Offerings/Amenities | Contact            |
++----------------------+-------+-------------------------+--------------------+
+| North Edge Inn       | 5 /   | Budget 3-star, AC, WiFi,| 913-3968 / 9568855 |
+| (Subject)            | 8 / 9 | hydromassage shower,    | northedgeinn@      |
+|                      |       | free breakfast, BBQ/    | gmail.com          |
+|                      |       | picnic area, tours      |                    |
++----------------------+-------+-------------------------+--------------------+
+| Beachwalk            | 3     | Beachfront (steps from  | 9103413            |
+| Kanditheemu          |       | bikini beach), on-site  | beachwalkmv@       |
+| (GH-1142)            |       | seafood restaurant,     | gmail.com          |
+|                      |       | "Beach View Deluxe"     |                    |
+|                      |       | (24 m², King, ocean     |                    |
+|                      |       | view), direct reef      |                    |
+|                      |       | snorkeling access       |                    |
++----------------------+-------+-------------------------+--------------------+
+| Gardens              | 4     | Boutique tropical       | 7938340            |
+| Kanditheemu          |       | garden stay, freshwater | garden.mdv@        |
+|                      |       | swimming pool, full-    | gmail.com          |
+|                      |       | service spa & wellness, |                    |
+|                      |       | open-air restaurant,    |                    |
+|                      |       | meeting room            |                    |
++----------------------+-------+-------------------------+--------------------+
+| Kanditheemu Inn      | 4     | Quiet village retreat,  | 9416831            |
+|                      |       | Wi-Fi, private balconies| kanditheemuinn@    |
+|                      |       | / garden views          | gmail.com          |
++----------------------+-------+-------------------------+--------------------+
+| Hiyala / Handhuvaru  | 3 ea. | Small local guesthouses | Hiyala: 998 8261   |
+| Guest House (+ 6     | (2-4  | and family homestays    | Handhuvaru:        |
+| homestays: Vanolhu,  | rooms | (e.g., Hudhuhudhu has   | 964 8270           |
+| Violinn, etc.)       | ea.)  | 2 rooms + kitchen)      |                    |
++----------------------+-------+-------------------------+--------------------+
+
+Comparative Takeaways:
+- Scale Advantage: If North Edge Inn's 8-9 room count (or 5-room/villa setup)
+  is accurate, it is the largest guesthouse on Kanditheemu by room capacity,
+  making it better suited for small groups/families than 3-4 room rivals.
+- Where Competitors Are Stronger:
+  - Gardens Kanditheemu differentiates on upscale leisure facilities (pool,
+    spa, open-air restaurant).
+  - Beachwalk Kanditheemu differentiates on beachfront proximity to the bikini
+    beach, named room specs (24 m² Beach View Deluxe), and its own seafood
+    restaurant.
+- Market Gap: None of the Kanditheemu guesthouses inspected on Visit
+  Kanditheemu publish live room rates or direct online booking on their own
+  standalone websites, relying heavily on `visitkanditheemu.com` or OTAs.
+
+--------------------------------------------------------------------------------
+11. BRAND MESSAGING AND CUSTOMER PERCEPTION
+--------------------------------------------------------------------------------
+- Official Messaging: Simple, welcoming, and practical. Visit Kanditheemu
+  describes it as "a small, friendly guesthouse... a comfortable, simple base
+  for exploring the island's beaches, surf and local life." Hotels.com focuses on
+  free Wi-Fi and daily continental breakfast.
+- Tone of Voice: Friendly, modest, and hospitality-focused (evidenced by
+  in-room palm-leaf "WELCOME TO KANDITHEEM" bed art). Communication online is
+  exclusively in English, though local guests/owners in the Maldives also
+  communicate in Dhivehi.
+- Alignment with Customer Perception: The single detailed Google Maps review
+  ("neat, spacious, and cozy rooms", "warm, welcoming", "truly homely",
+  "budget-friendly") aligns closely with the property's positioning as a
+  comfortable, unpretentious local stay. However, Agoda's automated/boilerplate
+  copy (claiming a pool, gym, and 4-star villa status) creates a risk of
+  expectation mismatch if not corrected.
+
+--------------------------------------------------------------------------------
+12. MARKET AND LOCAL CONTEXT (KANDITHEEMU, SHAVIYANI ATOLL)
+--------------------------------------------------------------------------------
+- Geography & Community: Kanditheemu (Dhivehi: ކަނޑިތީމު) is an inhabited
+  island in Shaviyani Atoll, ~258.78 km north of Malé, ~0.89 km² (1.72 km x
+  0.7 km), with a population of ~1,100-1,500+ residents.
+- Cultural & Historical Significance: Famous as the birthplace of the oldest
+  known written sample of the Thaana script (Dhivehi alphabet), inscribed on
+  the wooden doorposts of the historic Hukuru Miskiy (Friday Mosque) dated
+  1008 AH (1599 AD) and 1020 AH (1611 AD).
+- Getting There (from Velana International Airport, MLE):
+  1. Domestic flight from MLE to Hanimaadhoo International Airport (HAQ) —
+     or nearby Funadhoo (FND) / Ifuru / Kulhudhuffushi (HDK) — followed by a
+     45-60 minute speedboat transfer.
+  2. Direct speedboat from Malé (approx. 4-5 hours).
+  3. Regional public ferries (MTCC, e.g., connecting Kanditheemu with Funadhoo
+     and Kulhudhuffushi) or scheduled northern speedboats (e.g., Flying Fish).
+- Local Island Rules & Customs:
+  - As an inhabited local island, Islamic customs apply: modest dress
+    (shoulders and knees covered) is expected in village streets and public
+    areas; alcohol is not sold on local islands.
+  - Swimwear/bikinis are permitted only at designated Bikini Beach areas.
+- Island Attractions & Ecosystem (from `guide.visitkanditheemu.com`):
+  - Beaches & Surf: Bolikattafulhi (surf point + sandy beach), Bodu Fasgandu
+    (swimming beach), Ameenee Maalam, Rose Park (beach BBQ).
+  - Nature & Wildlife: Shark Point (night nurse/whitetip sharks & rays),
+    Thela Park (mangrove forest), Kandoofaa (mangroves), Kudadhoo (connected
+    island accessible on foot), Nikamathi & Bumbaru (tree canopy decks).
+  - Heritage & Culture: Hukuru Miskiy, Kandisaaru (heritage center), Kandi
+    Monument (Thaana script monument).
+  - On-Island Services: Kandi Divers (PADI dive center), Line Watersports
+    (Akuru Beach: canoes, SUPs, jet skis, banana boats), local buggies/taxis
+    (MVR 35-250), cycle rentals, local cafés (La Olla Bistro, OFI Cafe, Coffee
+    Table, Sol View), and 14 local shops/delivery marts.
+
+--------------------------------------------------------------------------------
+13. KEY FINDINGS AND INSIGHTS
+--------------------------------------------------------------------------------
+1. Finding: North Edge Inn is actively bookable and well-rated (4.5/5 on Google
+   Maps) but lacks an official website and verified social media presence.
+   - Evidence: Google Maps shows "Add website"; `northedgeinn.com` fails DNS;
+     no Instagram/Facebook accounts were found.
+   - Interpretation: Prospective guests rely entirely on fragmented OTAs and
+     Visit Kanditheemu, losing direct booking trust and clear information.
+
+2. Finding: Cross-platform data is heavily fragmented and contradictory.
+   - Evidence: Room count varies (5 on Hotels.com/Agoda vs. 8-9 on Visit
+     Kanditheemu); star rating varies (3★ vs. 4★); pets, parking, pool, and
+     gym claims directly contradict between Hotels.com and Agoda/Resort Life.
+   - Interpretation: OTA boilerplate text has likely introduced inaccurate
+     facility claims. Direct owner verification is essential before publishing
+     any website copy.
+
+3. Finding: The business's core appeal is homely, budget-friendly local island
+   hospitality (~$45-$59/night base) with excursion support.
+   - Evidence: Hotels.com pricing ($45-$59 base / $70-$84 total), Google Maps
+     review ("truly homely", "budget-friendly", "island tours, water
+     activities"), and hydromassage showers / welcome bed art in photos.
+   - Interpretation: Authenticity, transparency on transfers/taxes, and clear
+     excursion coordination are central to guest satisfaction.
+
+--------------------------------------------------------------------------------
+14. WEBSITE-RELEVANT BUSINESS INFORMATION
+--------------------------------------------------------------------------------
+Verified Facts Safe to Use (pending final owner sign-off):
+- Name & Location: North Edge Inn, Amaaz, Falaky Hingun, Kanditheemu 03010,
+  Shaviyani Atoll, Maldives (6.4405355, 72.9165261).
+- Positioning: Budget-friendly 3-star local island guesthouse; comfortable,
+  homely base for beaches, surfing, diving, and Maldivian island culture.
+- Core Amenities: Air conditioning, free Wi-Fi, private bathrooms with
+  hydromassage showers, electric kettle with complimentary tea/coffee/water,
+  daily housekeeping, laundry, 24-hour front desk/luggage storage, garden/BBQ
+  & picnic area, beach towels/loungers/umbrellas.
+- Breakfast: Complimentary continental breakfast served 6:30 AM - 7:30 AM.
+- Pricing Benchmark: From ~USD 45/night base (~USD 70/night incl. taxes/fees);
+  mandatory local/city tax USD 6/person/night (under age 2 exempt); rollaway
+  bed USD 9/day.
+- Island Context: Kanditheemu's Thaana script heritage, Hukuru Miskiy, Shark
+  Point, Bolikattafulhi surf point, bikini beach etiquette, and transfer routes
+  via Hanimaadhoo / Funadhoo / Kulhudhuffushi / Malé speedboat.
+
+Details That MUST NOT Be Assumed or Published Without Owner Verification:
+- Exact room count (5 vs. 8 vs. 9) and exact room category names/sizes (Comfort
+  Double vs. Twin vs. 5-Bedroom Whole Villa).
+- Preferred official phone/WhatsApp number (913-3968 vs. 9568855 vs. 966-2661)
+  and email (`northedgeinn@gmail.com` vs. `sales@northedgeinn.com`).
+- Whether pets, on-site parking, a swimming pool, or a fitness center exist
+  (strong evidence suggests pool/gym on Agoda/Resort Life are boilerplate errors).
+- Exact check-in/out times (12:00/12:00 vs. 12:30/14:00).
+- Half-board/full-board dinner pricing and specific transfer/excursion rates.
+
+--------------------------------------------------------------------------------
+15. INFORMATION GAPS AND UNCERTAINTIES
+--------------------------------------------------------------------------------
+- Exact legal ownership, management structure, and founding year.
+- True total room inventory and breakdown by bed type (Double vs. Twin vs. King).
+- Whether whole-house/villa bookings (as shown on Agoda) are still offered.
+- Official direct booking payment methods (bank transfer, cash MVR/USD, card).
+- Exact dinner/half-board/full-board menu and pricing.
+- Expedia and Traveloka full page contents (blocked by anti-bot / CAPTCHA).
+- High-resolution original photography and permission/licensing for reuse.
+
+--------------------------------------------------------------------------------
+16. SOURCES AND REFERENCES (ACCESSED NOVEMBER 28, 2026)
+--------------------------------------------------------------------------------
+1. Google Maps Listing (Primary):
+   https://maps.app.goo.gl/w1X7ernADgf9M1Kd8
+   (Resolved: https://www.google.com/maps/place/North+Edge+Inn/@6.4405355,72.9165261,17z/)
+2. Hotels.com Property Listing (ID 45672875):
+   https://www.hotels.com/ho1462532000/north-edge-inn-kanditheemu-maldives/
+3. Visit Kanditheemu — North Edge Inn Profile:
+   https://www.visitkanditheemu.com/kanditheemu/northedgeinn/
+4. Visit Kanditheemu — Places to Stay & Competitor Profiles:
+   https://www.visitkanditheemu.com/stay/
+   https://www.visitkanditheemu.com/kanditheemu/beachwalk/
+   https://www.visitkanditheemu.com/kanditheemu/gardens-kanditheemu/
+   https://www.visitkanditheemu.com/kanditheemu/kanditheemu-inn/
+5. Visit Kanditheemu — Island Tourist Guide, Transport & Dining:
+   https://guide.visitkanditheemu.com/
+6. Agoda Listings (Primary ID 9060546 & Stub ID h73440617):
+   https://www.agoda.com/en-gb/north-edge-inn/hotel/maldives-islands-mv.html
+   https://www.agoda.com/en-ie/north-edge-inn-h73440617/hotel/maldive-islands-mv.html
+7. Resort Life Travel Listing:
+   https://resortlife.travel/guesthouse/north-edge-inn
+8. Domain Check (Inactive):
+   https://northedgeinn.com/ (DNS net::ERR_NAME_NOT_RESOLVED)
+9. Web Search Contextual Sources:
+   Wikipedia (Kanditheemu geography, population, Hukuru Miskiy & Thaana script),
+   MTCC / regional ferry & transfer guides, and secondary travel aggregators.
+================================================================================

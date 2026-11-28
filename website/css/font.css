@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap');
+
+:root {
+  --fs: 1.8rem;
+  --fs-md: 1.6rem;
+  --h1: 8rem;
+  --h5: 2.8rem;
+}
+
+@media (max-width: 1599px) {
+  :root {
+    --fs: 1.6rem;
+    --h1: 7rem;
+    --h5: 2.4rem;
+  }
+}
+
+@media (max-width: 1399px) {
+  :root {
+    --h1: 6rem;
+    --h5: 2.2rem;
+  }
+}
+
+@media (max-width: 1199px) {
+  :root {
+    --h1: 6rem;
+    --h5: 2rem;
+  }
+}
+
+@media (max-width: 991px) {
+  :root {
+    --h1: 5rem;
+    --h5: 1.8rem;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --h1: 4.5rem;
+  }
+}
+
+html,
+body {
+  font-size: 62.5%;
+  line-height: 1.5;
+}
+
+body {
+  font-family: "franklin-gothic-urw", "Libre Franklin", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: var(--fs);
+  font-weight: 400;
+  color: #1d1d1b;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: normal;
+  margin: 0;
+}
+
+h1 {
+  font-size: var(--h1);
+  line-height: 1.4;
+}
+
+h5 {
+  font-size: var(--h5);
+  line-height: 1.4;
+}
+
+p {
+  margin: 0;
+  font-size: var(--fs);
+  line-height: 1.4;
+}

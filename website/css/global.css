@@ -1,0 +1,158 @@
+:root {
+  --gutter: 5rem;
+  --xxl: 10rem;
+  --xl: 8rem;
+  --lg: 6rem;
+  --md: 4rem;
+  --sm: 3rem;
+  --xs: 2rem;
+}
+
+@media (max-width: 991px) {
+  :root {
+    --gutter: 3rem;
+    --xxl: 7rem;
+    --xl: 6rem;
+    --lg: 4.5rem;
+    --md: 3rem;
+    --sm: 2rem;
+    --xs: 1.5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --xxl: 5rem;
+    --xl: 4.5rem;
+    --lg: 3.5rem;
+    --md: 2.5rem;
+  }
+}
+
+@media (max-width: 575px) {
+  :root {
+    --xxl: 4rem;
+    --xl: 3.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --gutter: 1.5rem;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  background-color: hsl(var(--light-yellow));
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+figure {
+  margin: 0;
+  overflow: hidden;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 100%;
+  padding-inline: var(--gutter);
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: var(--xxl);
+}
+
+.grid {
+  display: grid;
+}
+
+.grid.two-column {
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--gutter);
+}
+
+@media (max-width: 991px) {
+  .grid.two-column {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Pill Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 3.6rem;
+  padding: 0.5rem 2rem;
+  font-size: 1.8rem;
+  line-height: 1;
+  border-radius: 3rem;
+  border: 0.1rem dashed currentColor;
+  background: transparent;
+  cursor: pointer;
+  transition: border-style 0.2s ease, background-color 0.25s ease, color 0.25s ease;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  border-style: solid;
+}
+
+.btn-white {
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.btn-white:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.btn-dark-grey {
+  color: hsl(var(--dark-grey));
+  border-color: hsl(var(--dark-grey));
+}
+
+.btn-dark-grey:hover {
+  background-color: hsl(var(--dark-grey));
+  color: #ffffff;
+}
+
+/* Reveal & Image Wipe Containers */
+.image {
+  position: relative;
+  overflow: hidden;
+}
+
+.reveal-up {
+  will-change: transform, opacity;
+}
