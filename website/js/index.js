@@ -2,9 +2,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const hasGSAP = typeof gsap !== "undefined";
   if (hasGSAP) {
     gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
-    if (typeof ScrollSmoother !== "undefined") {
-      gsap.registerPlugin(ScrollSmoother);
-    }
   }
 
   /* ------------------------------------------------------------------------
@@ -37,86 +34,21 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* ------------------------------------------------------------------------
-     Smooth Scroll & Scroll-Driven Animations (GSAP)
+     Scroll-Driven Animations (GSAP)
      ------------------------------------------------------------------------ */
   if (hasGSAP) {
     const mm = gsap.matchMedia();
 
-    // ScrollSmoother on >= 800px when plugin is loaded
-    mm.add("(min-width: 800px)", () => {
-      if (typeof ScrollSmoother !== "undefined" && document.querySelector("#smooth-wrapper")) {
-        ScrollSmoother.create({
-          wrapper: "#smooth-wrapper",
-          content: "#smooth-content",
-          smooth: 1,
-          effects: true,
-          smoothTouch: 0.1,
-        });
-      }
-    });
-
-    // Header pin on homepage (>= 768px)
+    // Hero image subtle parallax zoom
     const heroSection = document.querySelector(".hero-section");
-    const headerElement = document.querySelector("#headerElement");
-    if (heroSection && headerElement) {
-      mm.add("(min-width: 768px)", () => {
-        ScrollTrigger.create({
-          trigger: heroSection,
-          start: "top top",
-          end: "bottom 20%",
-          pin: headerElement,
-          pinSpacing: false,
-          scrub: 1,
-        });
-      });
-
-      // Hero logo shrink & nav shift (>= 992px)
-      const logo = document.querySelector(".logo");
-      const headerNav = document.querySelector("#headerElement nav");
-      mm.add("(min-width: 992px)", () => {
-        if (logo) {
-          gsap.fromTo(
-            logo,
-            { y: 150, scale: 6.5 },
-            {
-              y: 0,
-              scale: 1,
-              ease: "none",
-              scrollTrigger: {
-                trigger: heroSection,
-                start: "top top",
-                end: "bottom 40%",
-                scrub: 1,
-              },
-            }
-          );
-        }
-        if (headerNav) {
-          gsap.fromTo(
-            headerNav,
-            { marginLeft: "0%" },
-            {
-              marginLeft: "20%",
-              ease: "none",
-              scrollTrigger: {
-                trigger: heroSection,
-                start: "top top",
-                end: "bottom 40%",
-                scrub: 1,
-              },
-            }
-          );
-        }
-      });
-
-      // Hero image parallax zoom
+    if (heroSection) {
       const heroImg = heroSection.querySelector("img");
       if (heroImg) {
         gsap.fromTo(
           heroImg,
-          { scale: 1 },
+          { scale: 1.06 },
           {
-            scale: 1.1,
+            scale: 1,
             ease: "none",
             scrollTrigger: {
               trigger: heroSection,
@@ -129,19 +61,14 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
 
-    // Scroll-to-bottom link fade-in
+    // Smooth scroll for anchor link
     const scrollDownLink = document.querySelector(".scrollToBottom-link");
     if (scrollDownLink) {
-      gsap.fromTo(
-        scrollDownLink,
-        { opacity: 0, y: -10 },
-        { opacity: 1, y: 0, duration: 1, ease: "power2.out" }
-      );
       scrollDownLink.addEventListener("click", (e) => {
         const target = scrollDownLink.getAttribute("href");
         if (target && target.startsWith("#")) {
           e.preventDefault();
-          gsap.to(window, { duration: 1, scrollTo: target, ease: "power2.inOut" });
+          gsap.to(window, { duration: 0.9, scrollTo: target, ease: "power2.inOut" });
         }
       });
     }
@@ -153,9 +80,9 @@ document.addEventListener("DOMContentLoaded", () => {
       if (bannerImg) {
         gsap.fromTo(
           bannerImg,
-          { scale: 1 },
+          { scale: 1.08 },
           {
-            scale: 1.2,
+            scale: 1,
             ease: "none",
             scrollTrigger: {
               trigger: bannerSection,
@@ -168,45 +95,6 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
 
-    // Subpage H1 scale & intro reveal (>= 992px)
-    const pageHeadingSpan = document.querySelector(".page-headding span");
-    const introGridContent = document.querySelector(".intro-grid-content");
-    if (pageHeadingSpan) {
-      mm.add("(min-width: 992px)", () => {
-        gsap.fromTo(
-          pageHeadingSpan,
-          { scale: 2.0 },
-          {
-            scale: 1,
-            ease: "none",
-            scrollTrigger: {
-              trigger: ".page-intro-section",
-              start: "top 70%",
-              end: "top 15%",
-              scrub: 1,
-            },
-          }
-        );
-        if (introGridContent) {
-          gsap.fromTo(
-            introGridContent,
-            { y: 120, autoAlpha: 0 },
-            {
-              y: 0,
-              autoAlpha: 1,
-              ease: "none",
-              scrollTrigger: {
-                trigger: ".page-intro-section",
-                start: "top 75%",
-                end: "top 25%",
-                scrub: 1,
-              },
-            }
-          );
-        }
-      });
-    }
-
     // Image wipe reveals (.image)
     document.querySelectorAll(".image").forEach((container) => {
       const img = container.querySelector("img");
@@ -214,19 +102,19 @@ document.addEventListener("DOMContentLoaded", () => {
       const tl = gsap.timeline({
         scrollTrigger: {
           trigger: container,
-          start: "top 98%",
+          start: "top 96%",
           toggleActions: "play none none none",
         },
       });
       tl.fromTo(
         container,
         { clipPath: "inset(0 100% 0 0)" },
-        { clipPath: "inset(0 0% 0 0)", duration: 0.65, ease: "power2.out" },
+        { clipPath: "inset(0 0% 0 0)", duration: 0.7, ease: "power2.out" },
         0
       ).fromTo(
         img,
-        { scale: 1.08 },
-        { scale: 1, duration: 0.7, ease: "power2.out" },
+        { scale: 1.06 },
+        { scale: 1, duration: 0.75, ease: "power2.out" },
         0
       );
     });
@@ -235,22 +123,22 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll(".reveal-up").forEach((el) => {
       gsap.fromTo(
         el,
-        { y: 40, autoAlpha: 0 },
+        { y: 32, autoAlpha: 0 },
         {
           y: 0,
           autoAlpha: 1,
-          duration: 0.7,
+          duration: 0.65,
           ease: "power2.out",
           scrollTrigger: {
             trigger: el,
-            start: "top 95%",
+            start: "top 94%",
             toggleActions: "play none none none",
           },
         }
       );
     });
 
-    // Rooms Showcase: Pin left column + color morph + active nav
+    // Rooms Showcase: Pin left column + Atoll color morph + active nav
     const roomSection = document.querySelector(".room-section");
     const roomsContentBlock = document.querySelector(".rooms-content-block");
     const roomBlocks = document.querySelectorAll(".rooms-image-block");
@@ -267,19 +155,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
       });
 
-      mm.add("(max-width: 991px)", () => {
-        ScrollTrigger.create({
-          trigger: ".rooms-grid",
-          start: "top top",
-          end: "bottom bottom",
-          onEnter: () => roomsContentBlock.classList.add("active"),
-          onLeave: () => roomsContentBlock.classList.remove("active"),
-          onEnterBack: () => roomsContentBlock.classList.add("active"),
-          onLeaveBack: () => roomsContentBlock.classList.remove("active"),
-        });
-      });
-
-      const roomColors = ["#6e7759", "#5f6c86", "#ad728e", "#6f6255"];
+      const roomColors = ["#215366", "#324E63", "#A86D55", "#425A4B"];
       roomBlocks.forEach((block, idx) => {
         const targetColor = block.getAttribute("data-bg") || roomColors[idx % roomColors.length];
         ScrollTrigger.create({
@@ -297,13 +173,12 @@ document.addEventListener("DOMContentLoaded", () => {
         });
         gsap.to(roomSection, {
           backgroundColor: color,
-          duration: 1.5,
+          duration: 1.2,
           ease: "power2.out",
           overwrite: "auto",
         });
       }
 
-      // Smooth anchor click for room list
       roomNavItems.forEach((li) => {
         const anchor = li.querySelector("a");
         if (!anchor) return;
@@ -311,13 +186,13 @@ document.addEventListener("DOMContentLoaded", () => {
           const href = anchor.getAttribute("href");
           if (href && href.startsWith("#")) {
             e.preventDefault();
-            gsap.to(window, { duration: 1, scrollTo: { y: href, offsetY: 60 }, ease: "power2.inOut" });
+            gsap.to(window, { duration: 0.9, scrollTo: { y: href, offsetY: 60 }, ease: "power2.inOut" });
           }
         });
       });
     }
 
-    // Apartment image pin & scale
+    // Villa image subtle scale on scroll
     const apartmentImg = document.querySelector(".apartment-img");
     if (apartmentImg) {
       const innerImg = apartmentImg.querySelector("img");
@@ -326,11 +201,11 @@ document.addEventListener("DOMContentLoaded", () => {
           innerImg,
           { scale: 1 },
           {
-            scale: 1.1,
+            scale: 1.08,
             ease: "none",
             scrollTrigger: {
               trigger: apartmentImg,
-              start: "top 80%",
+              start: "top 85%",
               end: "bottom top",
               scrub: 1,
             },
@@ -339,14 +214,14 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
 
-    // Experiences Zoom section (0.8 -> 1)
+    // Experiences Zoom section (0.86 -> 1)
     const zoomSection = document.querySelector(".image-zoom-section");
     if (zoomSection) {
       const zoomImg = zoomSection.querySelector("img");
       if (zoomImg) {
         gsap.fromTo(
           zoomImg,
-          { scale: 0.8 },
+          { scale: 0.86 },
           {
             scale: 1,
             ease: "none",
@@ -359,26 +234,6 @@ document.addEventListener("DOMContentLoaded", () => {
           }
         );
       }
-    }
-
-    // Booking Section Expanding Circle
-    const bookingSection = document.querySelector(".booking-section");
-    const bookingBg = document.querySelector(".booking-section-bg");
-    if (bookingSection && bookingBg) {
-      gsap.fromTo(
-        bookingBg,
-        { scale: 0.15 },
-        {
-          scale: 2.2,
-          ease: "none",
-          scrollTrigger: {
-            trigger: bookingSection,
-            start: "top bottom",
-            end: "bottom 60%",
-            scrub: 1,
-          },
-        }
-      );
     }
   }
 

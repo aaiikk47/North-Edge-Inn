@@ -53,7 +53,7 @@ body {
   margin: 0;
   padding: 0;
   overflow-x: clip;
-  background-color: hsl(var(--light-yellow));
+  background-color: hsl(var(--sand));
 }
 
 a {
@@ -107,47 +107,51 @@ img {
   }
 }
 
-/* Pill Buttons */
+/* Architectural Buttons */
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 3.6rem;
-  padding: 0.5rem 2rem;
-  font-size: 1.8rem;
+  gap: 0.8rem;
+  height: 4.2rem;
+  padding: 0.6rem 2.4rem;
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
   line-height: 1;
-  border-radius: 3rem;
-  border: 0.1rem dashed currentColor;
+  border-radius: 0.4rem;
+  border: 0.1rem solid currentColor;
   background: transparent;
   cursor: pointer;
-  transition: border-style 0.2s ease, background-color 0.25s ease, color 0.25s ease;
+  transition: background-color 0.22s ease, color 0.22s ease, transform 0.14s ease;
   white-space: nowrap;
 }
 
-.btn:hover {
-  border-style: solid;
+.btn:active {
+  transform: scale(0.97);
 }
 
 .btn-white {
   color: #ffffff;
-  border-color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.72);
 }
 
 .btn-white:hover {
-  background-color: rgba(255, 255, 255, 0.12);
+  background-color: #ffffff;
+  color: hsl(var(--atoll-navy));
+  border-color: #ffffff;
 }
 
 .btn-dark-grey {
-  color: hsl(var(--dark-grey));
-  border-color: hsl(var(--dark-grey));
+  color: hsl(var(--atoll-navy));
+  border-color: hsl(var(--atoll-navy));
 }
 
 .btn-dark-grey:hover {
-  background-color: hsl(var(--dark-grey));
+  background-color: hsl(var(--atoll-navy));
   color: #ffffff;
 }
 
-/* Reveal & Image Wipe Containers */
 .image {
   position: relative;
   overflow: hidden;
